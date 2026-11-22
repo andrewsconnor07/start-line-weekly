@@ -3,27 +3,42 @@
  "lvl": "hs",
  "iso": "2026-11-21",
  "week": "Nov 16–22, 2026",
- "status": "preview",
+ "status": "final",
  "name": "Nike Cross Regionals Northeast",
  "date": "Sat Nov 21",
  "where": "Wappingers Falls, NY · Bowdoin Park",
- "headline": "NXR Northeast: Two Nike Cross Nationals berths at Bowdoin Park",
- "summary": "New York, New Jersey, Pennsylvania and New England race for Nike Cross Nationals on the same day as the New York State Federation championships. The top two teams and top five individuals not on those teams advance to Portland on Dec. 5.",
+ "headline": "NXR Northeast: Brothers TC and Union Catholic punch NXN tickets",
+ "summary": "Brothers Track Club won the boys title with 132 points to Hawks TC’s 146, and both advance to Nike Cross Nationals; Phillips Exeter Harriers junior Bocelli Howland-Vlahakis won in 15:09.6, 4.2 seconds ahead of Horace Greeley’s Ryan Sykes. Union Catholic XC Club ran away with the girls title, scoring 43 points with five in the top 17, and Ridgewood XC (178) took the second NXN berth. Ocean Township’s Leah Starkey, running unattached, won the girls race in 17:14.5, 25.2 seconds clear of Tooky TC’s Madeleine Lane.",
  "lanes": [
   [
-   "2",
-   "Team berths",
-   "Girls · 12:35 p.m. ET"
+   "1",
+   "Brothers Track Club",
+   "Boys · 132"
   ],
   [
    "2",
-   "Team berths",
-   "Boys · 1:45 p.m. ET"
+   "Hawks TC",
+   "Boys · 146"
   ],
   [
-   "5",
-   "Individual berths",
-   "Per race"
+   "1",
+   "Union Catholic XC Club",
+   "Girls · 43"
+  ],
+  [
+   "2",
+   "Ridgewood XC",
+   "Girls · 178"
+  ],
+  [
+   "1",
+   "Bocelli Howland-Vlahakis",
+   "Phillips Exeter Harriers · 15:09.6"
+  ],
+  [
+   "1",
+   "Leah Starkey",
+   "Ocean Township · 17:14.5"
   ]
  ],
  "results": "https://results.leonetiming.com/xc.html?mid=9304",
