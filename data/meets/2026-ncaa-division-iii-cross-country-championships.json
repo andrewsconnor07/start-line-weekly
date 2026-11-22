@@ -3,49 +3,59 @@
  "lvl": "d3",
  "iso": "2026-11-21",
  "week": "Nov 16–22, 2026",
- "status": "preview",
+ "status": "final",
  "name": "NCAA Division III Cross Country Championships",
  "date": "Sat Nov 21",
  "where": "Northfield, MN · Bill Huyck Championship Course · host Carleton",
- "headline": "NCAA Championships: Wartburg vs. North Central, NYU goes for two",
- "summary": "No. 1 Wartburg and No. 2 North Central (Ill.) split the first-place votes after North Central won the Midwest Regional, 59 to 82, with No. 3 Johns Hopkins close behind. In the women’s race, unanimous No. 1 NYU goes for back-to-back titles, with No. 2 Williams the top threat.",
+ "headline": "NCAA Championships: Johns Hopkins runs away, Williams dethrones NYU",
+ "summary": "No. 3 Johns Hopkins ran away with the men’s title, scoring 63 points to No. 1 Wartburg’s 163, with No. 6 RPI third (176) and No. 2 North Central (Ill.) fourth (193); UW-Stevens Point’s Logan Murphy won the 8K in 23:37.0, 18 seconds ahead of Wartburg’s Isaiah Hammerand. No. 2 Williams won the women’s title with 63 points, 59 clear of No. 3 Middlebury (122), as defending champion No. 1 NYU placed third (128). Vassar’s Haley Schoenegge won the 6K in 20:04.8, 18.5 seconds ahead of UC Santa Cruz’s Elena Stanciu.",
  "lanes": [
   [
    "1",
-   "Wartburg",
-   "Men"
+   "Johns Hopkins",
+   "Men · 63"
   ],
   [
    "2",
-   "North Central (Ill.)",
-   "Men · Midwest champion"
+   "Wartburg",
+   "Men · 163"
   ],
   [
    "3",
-   "Johns Hopkins",
-   "Men"
+   "RPI",
+   "Men · 176"
   ],
   [
    "1",
-   "NYU",
-   "Women · defending champion"
+   "Williams",
+   "Women · 63"
   ],
   [
    "2",
-   "Williams",
-   "Women"
+   "Middlebury",
+   "Women · 122"
   ],
   [
    "3",
-   "Middlebury",
-   "Women"
+   "NYU",
+   "Women · 128"
+  ],
+  [
+   "1",
+   "Logan Murphy",
+   "UW-Stevens Point · 23:37.0"
+  ],
+  [
+   "1",
+   "Haley Schoenegge",
+   "Vassar · 20:04.8"
   ]
  ],
  "results": "https://results.leonetiming.com/xc.html?mid=9081",
  "watch": [
   [
-   "NCAA.com",
-   "https://www.ncaa.com/sports/cross-country-men/d3"
+   "Race replay",
+   "https://www.ncaa.com/video/cross-country-women/2026-11-16/diii-womens-and-mens-2026-cross-country-championship-fulll-replay-46577"
   ]
  ],
  "insights": []
