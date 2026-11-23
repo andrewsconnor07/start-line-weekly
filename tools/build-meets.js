@@ -27,6 +27,12 @@ const NL = Object.assign({ bar: "The weekend's races, in your inbox every Thursd
   fs.existsSync(nlFile) ? JSON.parse(fs.readFileSync(nlFile, "utf8")) : {});
 const NL_URL = c => `https://startlineweekly.beehiiv.com/subscribe?utm_source=startlineweekly&amp;utm_medium=site&amp;utm_campaign=${c}`;
 const NL_BAR = `<a class="nlbar" href="${NL_URL("topbar")}" target="_blank" rel="noopener">${esc(NL.bar)} <b>Get it free →</b></a>`;
+// Newsletter slide-in: tools/nlpop.js -> /nlpop.js (text from NL.pop), loaded by every page with one <script defer> tag in <head>.
+const POP = Object.assign({ eyebrow: "Free · Every Thursday", title: "Never miss a big race", text: "Every big meet's live results and streams, in your inbox before the weekend.", button: "Get the free email →" }, NL.pop || {});
+POP.url = NL_URL("popup").replace(/&amp;/g, "&");
+const POP_TAG = '<!--nlpop--><script src="/nlpop.js" defer></script><!--/nlpop-->';
+const addPop = h => h.replace(/<!--nlpop-->[\s\S]*?<!--\/nlpop-->/, "").replace("</head>", POP_TAG + "</head>");
+fs.writeFileSync(path.join(root, "nlpop.js"), fs.readFileSync(path.join(root, "tools/nlpop.js"), "utf8").replace("{{CFG}}", () => JSON.stringify(POP)));
 // ---- pick'em (data/pickem.json) ----
 // /pickem/ page: fans pick top 10 teams + top 15 runners per race and submit to a Google Form. `expert` holds
 // Connor's picks per race id; they also show on the matching championship meet pages (`page` = meet slug).
@@ -45,7 +51,7 @@ const expertFor = slug => {
   }
   return out.length ? out : null;
 };
-tpl = tpl.replace(/<!--nlbar-->[\s\S]*?<!--\/nlbar-->\n?/, "").replace('<header class="top">', `<!--nlbar-->${NL_BAR}<!--/nlbar-->\n<header class="top">`);
+tpl = addPop(tpl).replace(/<!--nlbar-->[\s\S]*?<!--\/nlbar-->\n?/, "").replace('<header class="top">', `<!--nlbar-->${NL_BAR}<!--/nlbar-->\n<header class="top">`);
 
 // ---- homepage data (MEETS) ----
 const home = fs.readFileSync(path.join(root, "index.html"), "utf8");
@@ -289,7 +295,7 @@ if (PK) {
 
 // ---- homepage newsletter bar + box (index.html) ----
 { const hp = path.join(root, "index.html"); let H = fs.readFileSync(hp, "utf8"); const H0 = H;
-  H = H.replace(/<!--nlbar-->[\s\S]*?<!--\/nlbar-->\n?/, "").replace('<header class="top">', `<!--nlbar-->${NL_BAR}<!--/nlbar-->\n<header class="top">`);
+  H = addPop(H).replace(/<!--nlbar-->[\s\S]*?<!--\/nlbar-->\n?/, "").replace('<header class="top">', `<!--nlbar-->${NL_BAR}<!--/nlbar-->\n<header class="top">`);
   H = H.replace(/<section class="nl"[\s\S]*?<\/section>/, () => NL_BOX("homepage"));
   H = H.replace(/<!--pickem-->[\s\S]*?<!--\/pickem-->\n?/, "");
   if (PK_CTA) H = H.replace(/(<section class="nl"[\s\S]*?<\/section>)/, (m0) => `<!--pickem-->${PK_CTA}<!--/pickem-->\n${m0}`);
