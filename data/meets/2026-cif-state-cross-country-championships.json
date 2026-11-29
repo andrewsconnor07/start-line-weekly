@@ -3,27 +3,32 @@
  "lvl": "hs",
  "iso": "2026-11-28",
  "week": "Nov 23–29, 2026",
- "status": "preview",
+ "status": "final",
  "name": "California CIF State Cross Country Championships",
  "date": "Sat Nov 28",
  "where": "Fresno, CA · Woodward Park",
- "headline": "CIF State Championships: JSerra, Mountain View and St. Francis chase state titles",
- "summary": "California crowns 10 state champions at Woodward Park. No. 6 JSerra Catholic girls won the Southern Section Division 4 title with 40 points, and No. 7 Mountain View boys and No. 10 St. Francis girls arrive as Central Coast Section champions.",
+ "headline": "CIF State: Buchanan rolls, Trabuco Hills edges Mountain View",
+ "summary": "No. 3 Buchanan ran away with the Division 1 girls title at 44 points to San Clemente's 144, and Trabuco Hills edged No. 7 Mountain View 91-99 for the D1 boys crown; Redondo Union's Mario Montoya (14:35.6) and Corona Santiago's Addyson Johns (17:05.1) won the D1 individual races. Sage Creek beat No. 6 JSerra Catholic on the sixth-runner tiebreaker after both scored 58 in D4 girls, though JSerra's Reese Holley won the race in 17:13.5, and No. 10 St. Francis placed 10th in D2 girls behind Monte Vista (131) and El Toro (174). The day's fastest times came from Rio Mesa's Derek Luna (14:33.9, D2 boys), Fresno Christian's Blake Bay (14:34.4, D5 boys) and Branson's Farah Allen (16:51.5, D5 girls).",
  "lanes": [
   [
-   "6",
-   "JSerra Catholic",
-   "Girls · Southern Section D4 champion"
+   "1",
+   "Buchanan",
+   "D1 Girls · 44 pts"
   ],
   [
-   "7",
+   "1",
+   "Trabuco Hills",
+   "D1 Boys · 91 pts"
+  ],
+  [
+   "2",
    "Mountain View",
-   "Boys · CCS D1 champion"
+   "D1 Boys · 99 pts"
   ],
   [
-   "10",
-   "St. Francis",
-   "Girls · CCS D2 champion"
+   "2",
+   "JSerra Catholic",
+   "D4 Girls · 58 pts, lost tiebreaker"
   ]
  ],
  "results": "https://rt.trackscoreboard.com/meets/112826/events",
