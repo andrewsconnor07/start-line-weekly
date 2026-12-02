@@ -3,17 +3,22 @@
  "kind": "meet",
  "lvl": "d2",
  "iso": "2026-12-04",
- "week": "Nov 23–29, 2026",
+ "week": "Nov 30–Dec 6, 2026",
  "name": "NCAA Division II Cross Country Championships",
  "date": "Dec. 4, 2026",
  "where": "Lawrence, KS · Rim Rock Farm",
  "headline": "NCAA Division II Cross Country Championships",
  "status": "preview",
- "summary": "The D-II national championship at Rim Rock Farm. Men: No. 1 Wingate, No. 2 Adams State, No. 3 Colorado School of Mines and No. 4 Lee (Tenn.). Women: No. 1 Adams State, No. 2 Wingate, No. 3 West Texas A&M and No. 4 Western Colorado.",
- "results": null,
+ "summary": "The D-II national championship at Rim Rock Farm, with every team in both top 10s entered. Men: No. 1 Wingate, No. 2 Adams State, No. 3 Colorado School of Mines and No. 4 Lee (Tenn.), with South Central champion Dawson Gunn of Mines. Women: No. 1 Adams State, No. 2 Wingate, No. 3 West Texas A&M and No. 4 Western Colorado. · Men's 10K 10 a.m. CT · Women's 6K 11:15 a.m. CT",
+ "results": "https://results.leonetiming.com/xc.html?mid=9263",
  "info": null,
- "watch": [],
+ "watch": [
+  [
+   "NCAA.com",
+   "https://www.ncaa.com/liveschedule/2026/12/04"
+  ]
+ ],
  "lanes": [],
  "hub": "/championships/",
- "hubTitle": "California State Finals"
+ "hubTitle": "D-II Nationals & NXN Weekend"
 }

@@ -1,47 +1,55 @@
 {
- "week": "Nov 23–29, 2026",
- "title": "California State Finals",
- "blurb": "California's CIF State Championships close the high school state-meet season Saturday at Woodward Park, with the D-II national championship coming next.",
+ "week": "Nov 30–Dec 6, 2026",
+ "title": "D-II Nationals & NXN Weekend",
+ "blurb": "The NCAA Division II Championships on Friday at Rim Rock Farm and Nike Cross Nationals on Saturday in Portland, with live results and streams in one place.",
  "stats": [
   [
+   "d2",
+   "D-II national championship"
+  ],
+  [
    "hs",
-   "high school state championship"
+   "high school national championship"
   ]
  ],
- "seo": "CIF State Cross Country Live Results & Stream",
- "desc": "Live results and the NFHS Network stream for the 2026 California CIF State Cross Country Championships at Woodward Park, Nov. 28, plus what's coming next in the postseason.",
+ "seo": "D-II Cross Country Championships & Nike Cross Nationals Live Results & Streams",
+ "desc": "Live results and streams for the 2026 NCAA Division II Cross Country Championships (Dec. 4, Rim Rock Farm) and Nike Cross Nationals (Dec. 5, Portland).",
  "meets": [
-  {
-   "name": "California CIF State Cross Country Championships",
-   "lvl": "hs",
-   "conf": "California",
-   "day": "2026-11-28",
-   "where": "Fresno, CA · Woodward Park",
-   "time": "First race 8:30 a.m. PT",
-   "why": "California's state championship, with five divisions each for boys and girls. No. 6 JSerra Catholic girls (Southern Section Division 4 champion), No. 7 Mountain View boys and No. 10 St. Francis girls (both Central Coast Section champions) carry DyeStat national rankings.",
-   "results": "https://rt.trackscoreboard.com/meets/112826/events",
-   "info": "https://ca.milesplit.com/meets/773798-cif-state-xc-championships-2026/info",
-   "watch": [
-    [
-     "NFHS Network",
-     "https://www.nfhsnetwork.com/events/cif/gam4705ea0173"
-    ]
-   ],
-   "top": true,
-   "recap": "No. 3 Buchanan ran away with the Division 1 girls title at 44 points to San Clemente's 144, and Trabuco Hills edged No. 7 Mountain View 91-99 for the D1 boys crown; Redondo Union's Mario Montoya (14:35.6) and Corona Santiago's Addyson Johns (17:05.1) won the D1 individual races. Sage Creek beat No. 6 JSerra Catholic on the sixth-runner tiebreaker after both scored 58 in D4 girls, though JSerra's Reese Holley won the race in 17:13.5, and No. 10 St. Francis placed 10th in D2 girls behind Monte Vista (131) and El Toro (174). The day's fastest times came from Rio Mesa's Derek Luna (14:33.9, D2 boys), Fresno Christian's Blake Bay (14:34.4, D5 boys) and Branson's Farah Allen (16:51.5, D5 girls)."
-  },
   {
    "name": "NCAA Division II Cross Country Championships",
    "lvl": "d2",
    "conf": "NCAA",
    "day": "2026-12-04",
    "where": "Lawrence, KS · Rim Rock Farm",
-   "time": "",
-   "why": "The D-II national championship at Rim Rock Farm. Men: No. 1 Wingate, No. 2 Adams State, No. 3 Colorado School of Mines and No. 4 Lee (Tenn.). Women: No. 1 Adams State, No. 2 Wingate, No. 3 West Texas A&M and No. 4 Western Colorado.",
-   "results": null,
+   "time": "Men's 10K 10 a.m. CT · Women's 6K 11:15 a.m. CT",
+   "why": "The D-II national championship at Rim Rock Farm, with every team in both top 10s entered. Men: No. 1 Wingate, No. 2 Adams State, No. 3 Colorado School of Mines and No. 4 Lee (Tenn.), with South Central champion Dawson Gunn of Mines. Women: No. 1 Adams State, No. 2 Wingate, No. 3 West Texas A&M and No. 4 Western Colorado.",
+   "results": "https://results.leonetiming.com/xc.html?mid=9263",
    "info": null,
-   "watch": [],
-   "next": true
+   "watch": [
+    [
+     "NCAA.com",
+     "https://www.ncaa.com/liveschedule/2026/12/04"
+    ]
+   ],
+   "top": true
+  },
+  {
+   "name": "Nike Cross Nationals",
+   "lvl": "hs",
+   "conf": "NXN",
+   "day": "2026-12-05",
+   "where": "Portland, OR · Glendoveer Golf Course",
+   "time": "Girls 10:05 a.m. PT · Boys 11:35 a.m. PT",
+   "why": "The high school national championship, with 22 teams and 45 individuals in each race. Boys: DyeStat No. 1 Summit (OR), No. 2 Niwot (CO) and No. 3 Christ School (NC), plus No. 1 Marcelo Mantecon and No. 2 Abdinasir Hassan. Girls: No. 1 Union Catholic (NJ), No. 3 Lone Peak (UT) and No. 4 Crater (OR), plus No. 1 Leah Starkey and No. 2 Natasza Dudek.",
+   "results": "https://www.milesplit.com/meets/770580-nike-cross-nationals-2026",
+   "info": null,
+   "watch": [
+    [
+     "NikeCrossNationals.com",
+     "https://www.nikecrossnationals.com/"
+    ]
+   ],
+   "top": true
   }
  ]
 }
