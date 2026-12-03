@@ -27,8 +27,12 @@
    "info": null,
    "watch": [
     [
-     "NCAA.com",
-     "https://www.ncaa.com/liveschedule/2026/12/04"
+     "NCAA.com · Men",
+     "https://www.ncaa.com/event/4840"
+    ],
+    [
+     "NCAA.com · Women",
+     "https://www.ncaa.com/event/4839"
     ]
    ],
    "top": true

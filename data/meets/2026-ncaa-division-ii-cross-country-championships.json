@@ -54,8 +54,12 @@
  "results": "https://results.leonetiming.com/xc.html?mid=9263",
  "watch": [
   [
-   "Watch · NCAA.com",
-   "https://www.ncaa.com/liveschedule/2026/12/04"
+   "Watch · Men (NCAA.com)",
+   "https://www.ncaa.com/event/4840"
+  ],
+  [
+   "Watch · Women (NCAA.com)",
+   "https://www.ncaa.com/event/4839"
   ]
  ],
  "insights": []
