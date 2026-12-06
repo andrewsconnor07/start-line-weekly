@@ -3,52 +3,52 @@
  "lvl": "hs",
  "iso": "2026-12-05",
  "week": "Nov 30–Dec 6, 2026",
- "status": "preview",
+ "status": "final",
  "name": "Nike Cross Nationals",
  "date": "Sat Dec 5",
  "where": "Portland, OR · Glendoveer Golf Course",
- "headline": "Nike Cross Nationals: Hassan vs. Mantecon, Union Catholic goes for the title",
- "summary": "DyeStat’s top two boys meet at Glendoveer: No. 1 Marcelo Mantecon, unbeaten this fall, and No. 2 Abdinasir Hassan, who ran 13:56.1 to win NXR Southwest. No. 1 Summit, No. 2 Niwot and No. 3 Christ School headline the boys team race, while No. 1 Union Catholic leads the girls against No. 3 Lone Peak, with No. 1 Leah Starkey and No. 2 Natasza Dudek up front.",
+ "headline": "Nike Cross Nationals: Niwot and Union Catholic win, Mantecon edges Hassan",
+ "summary": "No. 2 Niwot (CO) won the boys title with 140 points, 13 ahead of No. 3 Christ School (NC) (153), with No. 7 Southlake Carroll (TX) third (155) and No. 1 Summit (OR) fourth (182). DyeStat’s No. 1 Marcelo Mantecon of Belen Jesuit (FL) won the boys 5K in 14:32.3, the same time as No. 2 Abdinasir Hassan of Northfield (CO). No. 1 Union Catholic (NJ) ran away with the girls title, 98 points to No. 3 Lone Peak’s (UT) 172, with No. 8 Ann Arbor Pioneer (MI) third (186), and No. 1 Leah Starkey of Ocean Township (NJ) won in 16:49.1, 2.8 seconds clear, with No. 2 Natasza Dudek third (17:02.0).",
  "lanes": [
   [
    "1",
-   "Summit (OR)",
-   "Boys · NXR Northwest champion"
+   "Niwot (CO)",
+   "Boys · 140"
   ],
   [
    "2",
-   "Niwot (CO)",
-   "Boys · NXR Southwest champion"
+   "Christ School (NC)",
+   "Boys · 153"
+  ],
+  [
+   "3",
+   "Southlake Carroll (TX)",
+   "Boys · 155"
   ],
   [
    "1",
    "Union Catholic (NJ)",
-   "Girls · NXR Northeast champion"
+   "Girls · 98"
+  ],
+  [
+   "2",
+   "Lone Peak (UT)",
+   "Girls · 172"
   ],
   [
    "3",
-   "Lone Peak (UT)",
-   "Girls · NXR Southwest champion"
+   "Ann Arbor Pioneer (MI)",
+   "Girls · 186"
   ],
   [
    "1",
    "Marcelo Mantecon",
-   "Belen Jesuit (FL) · Boys"
-  ],
-  [
-   "2",
-   "Abdinasir Hassan",
-   "Northfield (CO) · Boys"
+   "Belen Jesuit (FL) · 14:32.3"
   ],
   [
    "1",
    "Leah Starkey",
-   "Ocean Township (NJ) · Girls"
-  ],
-  [
-   "2",
-   "Natasza Dudek",
-   "Ann Arbor Pioneer (MI) · Girls"
+   "Ocean Township (NJ) · 16:49.1"
   ]
  ],
  "results": "https://live.athletic.net/meets/80640",
