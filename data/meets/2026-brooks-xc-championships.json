@@ -3,52 +3,52 @@
  "lvl": "hs",
  "iso": "2026-12-12",
  "week": "Dec 7–13, 2026",
- "status": "preview",
+ "status": "final",
  "name": "Brooks XC Championships",
  "date": "Sat Dec 12",
  "where": "San Diego, CA · Balboa Park (Morley Field)",
- "headline": "Brooks XC Championships: Mantecon and Hassan meet again, Dudek defends",
- "summary": "NXN champion Marcelo Mantecon and Abdinasir Hassan, given the same 14:32.3 in Portland, race again in San Diego with DyeStat No. 3 Oliver Horton and No. 4 Ruel Newberry in the boys 5K. Defending champion Natasza Dudek leads the girls field with No. 3 Hadassah Beshears, No. 4 Ruby Ihmels and Northeast regional champion Kathryn Froelich.",
+ "headline": "Brooks XC Championships: Hassan and Dawson win national titles",
+ "summary": "DyeStat No. 2 Abdinasir Hassan of Northfield (CO) won the boys 5K in 14:48.6, 12.7 seconds ahead of Denton Guyer (TX)’s Ruel Newberry (15:01.3), with Rockhurst (MO)’s Jack McGovern third in 15:02.9; the Midwest team took the boys regional team score with 27 points to the South’s 44. DyeStat No. 8 Elle Dawson of Ragsdale (NC) won the girls 5K in 17:04.9, 8.3 seconds clear of Har-Ber (AR)’s Hadassah Beshears, as defending champion Natasza Dudek placed fifth in 17:40.4. The Midwest also won the girls team score, 25 points to the South’s 52.",
  "lanes": [
   [
    "1",
-   "Marcelo Mantecon",
-   "Belen Jesuit (FL) · Boys"
-  ],
-  [
-   "2",
    "Abdinasir Hassan",
-   "Northfield (CO) · Boys"
-  ],
-  [
-   "3",
-   "Oliver Horton",
-   "Coronado (CO) · Boys"
-  ],
-  [
-   "4",
-   "Ruel Newberry",
-   "Denton Guyer (TX) · Boys"
+   "Northfield (CO) · Boys · 14:48.6"
   ],
   [
    "2",
-   "Natasza Dudek",
-   "Ann Arbor Pioneer (MI) · Girls"
+   "Ruel Newberry",
+   "Denton Guyer (TX) · Boys · 15:01.3"
   ],
   [
    "3",
+   "Jack McGovern",
+   "Rockhurst (MO) · Boys · 15:02.9"
+  ],
+  [
+   "1",
+   "Elle Dawson",
+   "Ragsdale (NC) · Girls · 17:04.9"
+  ],
+  [
+   "2",
    "Hadassah Beshears",
-   "Har-Ber (AR) · Girls"
+   "Har-Ber (AR) · Girls · 17:13.2"
   ],
   [
-   "4",
-   "Ruby Ihmels",
-   "Century (ND) · Girls"
+   "5",
+   "Natasza Dudek",
+   "Ann Arbor Pioneer (MI) · Girls · 17:40.4"
   ],
   [
-   "6",
-   "Kathryn Froelich",
-   "Peters Township (PA) · Girls"
+   "1",
+   "Midwest",
+   "Boys team · 27"
+  ],
+  [
+   "1",
+   "Midwest",
+   "Girls team · 25"
   ]
  ],
  "results": "https://finishedresults.trackscoreboard.com/meets/14389/events",
